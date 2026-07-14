@@ -1,0 +1,4 @@
+# wrap checkouts; packagefiles and .wrap files are tracked
+/subprojects/*/
+!/subprojects/packagefiles/
+/subprojects/.wraplock
